@@ -1,0 +1,65 @@
+{
+  "trips": [
+    {
+      "id": "trip-tokyo-orbit",
+      "title": "Neon Kyoto & Tokyo Orbit",
+      "destination": "Japan",
+      "citizenship": "India",
+      "daysCount": 4,
+      "createdAt": "2026-12-03T14:25:02.648Z",
+      "days": {
+        "1": [
+          {
+            "id": "seed-1",
+            "title": "Shibuya Sky Observatory",
+            "type": "destination",
+            "cost": 28,
+            "notes": "Sunset cosmic skyline view"
+          },
+          {
+            "id": "seed-2",
+            "title": "Park Hyatt Shinjuku",
+            "type": "hotel",
+            "cost": 340,
+            "notes": "Skyline suite check-in"
+          }
+        ],
+        "2": [
+          {
+            "id": "seed-3",
+            "title": "TeamLab Planets",
+            "type": "destination",
+            "cost": 32,
+            "notes": "Immersive digital space art"
+          },
+          {
+            "id": "seed-4",
+            "title": "Ichiran Shibuya Ramen",
+            "type": "restaurant",
+            "cost": 18,
+            "notes": "Late-night tonkotsu"
+          }
+        ],
+        "3": [
+          {
+            "id": "seed-5",
+            "title": "Fushimi Inari Taisha",
+            "type": "destination",
+            "cost": 0,
+            "notes": "Early morning torii hike"
+          }
+        ],
+        "4": [
+          {
+            "id": "seed-6",
+            "title": "Narita Express Return",
+            "type": "flight",
+            "cost": 45,
+            "notes": "Departure transfer"
+          }
+        ]
+      }
+    }
+  ],
+  "bookings": []
+}

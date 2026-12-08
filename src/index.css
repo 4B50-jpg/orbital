@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #05070f;
+    color: #f1f5f9;
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: auto;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+/* Custom Cosmic Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #05070f;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00f5d4, #7b2cbf, #ff6d00);
+  border-radius: 999px;
+}
+
+/* Frosted Cosmic Glassmorphism */
+.glass-panel {
+  background: linear-gradient(135deg, rgba(13, 18, 36, 0.72), rgba(7, 10, 22, 0.85));
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(16, 23, 46, 0.65), rgba(8, 12, 26, 0.82));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(0, 245, 212, 0.45);
+  box-shadow: 0 16px 48px rgba(0, 245, 212, 0.12), 0 0 28px rgba(123, 44, 191, 0.16);
+}
+
+/* Aurora Gradient Text */
+.aurora-text {
+  background: linear-gradient(110deg, #00f5d4 0%, #7b2cbf 48%, #ff6d00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.aurora-border {
+  position: relative;
+}
+.aurora-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(120deg, rgba(0, 245, 212, 0.5), rgba(123, 44, 191, 0.5), rgba(255, 109, 0, 0.5));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Subtle Grid & Scanlines */
+.cosmic-grid {
+  background-image:
+    linear-gradient(rgba(0, 245, 212, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(123, 44, 191, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Leaflet Dark Cosmic Overrides */
+.leaflet-container {
+  background: #060914 !important;
+  font-family: 'Inter', sans-serif !important;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: rgba(9, 13, 28, 0.94) !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(0, 245, 212, 0.35);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7) !important;
+}
+.leaflet-control-attribution {
+  background: rgba(5, 7, 15, 0.7) !important;
+  color: #64748b !important;
+  font-size: 10px !important;
+}
+.leaflet-control-attribution a {
+  color: #00f5d4 !important;
+}
+
+@keyframes orbitPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 0.25;
+  }
+}
+
+.gps-pulse {
+  animation: orbitPulse 2.2s ease-in-out infinite;
+}
+
+/* Floating Sales / Travel Concierge Widget */
+@keyframes slide-up {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.sales-float-widget--bottom-right {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  transition: all 0.3s ease;
+}
+
+.sales-float-widget__chatbox {
+  background-color: #ffffff;
+  color: #0f172a;
+  box-shadow: 0px 12px 36px rgba(0, 0, 0, 0.35), 0px 2px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.sales-float-widget--active {
+  animation: slide-up 0.4s ease-out;
+}
