@@ -2,15 +2,14 @@
   "name": "orbita-space-travel-platform",
   "version": "1.0.0",
   "private": true,
-  "description": "ORBITA — Futuristic Full-Stack Space-Themed Travel & Global Exploration Platform",
   "type": "module",
+  "description": "ORBITA — Cosmic Travel & Global Exploration Engine",
   "scripts": {
-    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "dev": "concurrently \"npm run client\" \"npm run server\"",
     "client": "vite",
     "server": "node server/index.js",
     "build": "vite build",
-    "preview": "vite preview",
-    "start": "node server/index.js"
+    "preview": "vite preview"
   },
   "dependencies": {
     "@react-three/drei": "^9.114.3",
